@@ -24670,7 +24670,7 @@ TilemapRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -684303051
-  m_SortingLayer: 12
+  m_SortingLayer: 13
   m_SortingOrder: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 1.125, y: 1.5625, z: 0}
@@ -28375,6 +28375,9 @@ GameObject:
   - component: {fileID: 1211344739}
   - component: {fileID: 1211344741}
   - component: {fileID: 1211344740}
+  - component: {fileID: 1211344744}
+  - component: {fileID: 1211344743}
+  - component: {fileID: 1211344742}
   m_Layer: 0
   m_Name: House
   m_TagString: Untagged
@@ -28439,7 +28442,7 @@ TilemapRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -2100465733
-  m_SortingLayer: 11
+  m_SortingLayer: 12
   m_SortingOrder: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 1.28125, y: 0.625, z: 0}
@@ -28521,6 +28524,154 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!66 &1211344742
+CompositeCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1211344738}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_GeometryType: 0
+  m_GenerationType: 0
+  m_EdgeRadius: 0
+  m_ColliderPaths:
+  - m_Collider: {fileID: 1211344744}
+    m_ColliderPaths:
+    - - X: -114062496
+        Y: 16875000
+      - X: -107187504
+        Y: 20625000
+      - X: -107187504
+        Y: 26250000
+      - X: -110937504
+        Y: 28750000
+      - X: -112812496
+        Y: 36250000
+      - X: -126562496
+        Y: 36250000
+      - X: -135937504
+        Y: 35000000
+      - X: -142812496
+        Y: 26250000
+      - X: -142812496
+        Y: 20000000
+      - X: -141562496
+        Y: 18750000
+      - X: -132812496
+        Y: 13750000
+      - X: -124062496
+        Y: 13750000
+  m_CompositePaths:
+    m_Paths:
+    - - {x: -12.406253, y: 1.375}
+      - {x: -11.406248, y: 1.6875011}
+      - {x: -10.718751, y: 2.062516}
+      - {x: -10.718762, y: 2.6250079}
+      - {x: -11.093753, y: 2.8750098}
+      - {x: -11.281271, y: 3.625}
+      - {x: -12.656252, y: 3.625}
+      - {x: -13.593757, y: 3.4999921}
+      - {x: -14.28125, y: 2.6249912}
+      - {x: -14.281241, y: 1.9999924}
+      - {x: -14.156246, y: 1.874998}
+      - {x: -13.281243, y: 1.375}
+  m_VertexDistance: 0.0005
+  m_OffsetDistance: 0.00005
+  m_UseDelaunayMesh: 0
+  m_CompositeGameObject: {fileID: 1211344738}
+--- !u!50 &1211344743
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1211344738}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
+--- !u!19719996 &1211344744
+TilemapCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1211344738}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 1
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_MaximumTileChangeCount: 1000
+  m_ExtrusionFactor: 0
+  m_UseDelaunayMesh: 0
 --- !u!1 &1274764034
 GameObject:
   m_ObjectHideFlags: 0

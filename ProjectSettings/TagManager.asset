@@ -74,6 +74,9 @@ TagManager:
   - name: Fence
     uniqueID: 3396252959
     locked: 0
+  - name: Door
+    uniqueID: 3374709095
+    locked: 0
   - name: Flag
     uniqueID: 793970323
     locked: 0
