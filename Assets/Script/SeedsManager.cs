@@ -8,15 +8,14 @@ public class SeedsManager : MonoBehaviour
 
     [Header("Tilemap Config")]
     public Tilemap treeTilemap; // Kéo Tilemap chứa cây vào đây
-
     [Header("Seed type list")]
     public GameObject[] seedPrefabs; // Kéo 3 loại hạt giống từ thư mục Seed vào đây
-
     [Header("Spawn config")]
     public float minSpawnDelay = 5f;
     public float maxSpawnDelay = 15f;
     public int maxSeedsOnMap = 10;
-
+    [Header("UI Feedback")]
+    public GameObject floatingTextPrefab;
     // Thay đổi từ List<TreeSpawning> sang List<Vector3> để lưu tọa độ thế giới của cây
     private List<Vector3> treeWorldPositions = new List<Vector3>();
     private int currentSeedsCount = 0;
@@ -40,6 +39,29 @@ public class SeedsManager : MonoBehaviour
 
         // 2. Bắt đầu chu kỳ spawn
         ScheduleNextSpawn();
+    }
+    public void OnSeedPickedUp(Vector3 seedPosition, string seedName)
+    {
+        currentSeedsCount--;
+
+        if (floatingTextPrefab != null)
+        {
+            GameObject textObj = Instantiate(floatingTextPrefab, seedPosition, Quaternion.identity);
+            var textMesh = textObj.GetComponentInChildren<TMPro.TextMeshProUGUI>();
+
+            if (textMesh != null)
+            {
+                string cleanName = seedName.Replace("(Clone)", "").Trim();
+                textMesh.text = "+1 " + cleanName;
+
+                if (cleanName.Contains("Apple") || cleanName.Contains("Tomato"))
+                    textMesh.color = Color.green;
+                else if (cleanName.Contains("Ornamental"))
+                {
+                    textMesh.color = Color.red;
+                }
+            }
+        }
     }
 
     // Hàm quét Tilemap để tìm vị trí có gạch (cây)
@@ -107,10 +129,5 @@ public class SeedsManager : MonoBehaviour
         {
             return 2;
         }
-    }
-
-    public void OnSeedPickedUp()
-    {
-        currentSeedsCount--;
     }
 }
