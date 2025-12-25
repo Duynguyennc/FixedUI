@@ -24500,6 +24500,57 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!1 &118598303
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 118598305}
+  - component: {fileID: 118598306}
+  m_Layer: 0
+  m_Name: SeedsManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &118598305
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 118598303}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.8422103, y: -0.35198414, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &118598306
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 118598303}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 319ae3cf1d41e5f478973c0042bf92ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  seedPrefabs:
+  - {fileID: 4654305936490093219, guid: 1cd67e3167006354cb473371a63ab467, type: 3}
+  - {fileID: 1472467790234839008, guid: ce4297cff3aa8554da08f3d7bb3bf13c, type: 3}
+  - {fileID: 2256855344805773809, guid: 786013565afec924ab8467aef196aad4, type: 3}
+  minSpawnDelay: 5
+  maxSpawnDelay: 15
+  maxSeedsOnMap: 10
 --- !u!1 &229450017
 GameObject:
   m_ObjectHideFlags: 0
@@ -24606,6 +24657,7 @@ GameObject:
   - component: {fileID: 745743213}
   - component: {fileID: 745743215}
   - component: {fileID: 745743214}
+  - component: {fileID: 745743216}
   m_Layer: 0
   m_Name: Tree
   m_TagString: Untagged
@@ -28104,6 +28156,18 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &745743216
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 745743212}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fcb7199dde1f8c45bf351b36c108c78, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &922480568
 GameObject:
   m_ObjectHideFlags: 0
@@ -53359,3 +53423,4 @@ SceneRoots:
   - {fileID: 229450019}
   - {fileID: 593656326}
   - {fileID: 1526376038}
+  - {fileID: 118598305}
